@@ -159,3 +159,7 @@ venv/
 __pycache__/
 *.pyc
 data/raw/cta_gtfs/
+
+# Node.js
+node_modules/
+dist/
