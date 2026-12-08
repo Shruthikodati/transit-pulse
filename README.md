@@ -1,6 +1,10 @@
 # TransitPulse
 
-A real-time Chicago CTA transit tracking application featuring an interactive vehicle map, live transit updates, delay predictions, and service alerts.
+An open-source, full-stack Chicago CTA transit tracking platform built with React, TypeScript, Node.js, PostgreSQL, PostGIS, and Redis.
+
+TransitPulse collects real-time CTA bus and train data, processes vehicle positions, and provides an interactive map for exploring Chicago's public transportation network.
+
+Currently under active development.
 
 **Tech Stack:** React, TypeScript, Node.js, Express, PostgreSQL, PostGIS, Redis, WebSockets, Docker, and MapLibre GL JS.
 
@@ -81,7 +85,7 @@ TransitPulse follows a full-stack architecture with separate frontend, backend, 
                          |
                    Backend API
                          |
-                  WebSocket Server
+                  WebSocket Server(planned)
                          |
                    React Frontend
                          |
@@ -137,7 +141,6 @@ transit-pulse/
 │
 ├── frontend/
 │
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
