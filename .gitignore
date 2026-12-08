@@ -163,3 +163,20 @@ data/raw/cta_gtfs/
 # Node.js
 node_modules/
 dist/
+# Local databases and backups
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+
+# Python environments
+.venv/
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and certificates
+*.pem
+*.key
